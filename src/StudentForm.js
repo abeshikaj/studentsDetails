@@ -148,7 +148,7 @@ function StudentForm(){
     <p><strong>Degree Program:</strong> {selectedStudent.degree_program}</p>
     <p><strong>GPA:</strong> {selectedStudent.gpa}</p>
     <p><strong>Description:</strong> {selectedStudent.description}</p>
-    <button style={{background:"red",color:"white"}} onClick={() => setSelectedStudent(null)}>Close</button>
+    <button style={{background:"pink",color:"white"}} onClick={() => setSelectedStudent(null)}>Close</button>
         <button style={{background:"red",color:"white"}} onClick={() => deleteStudent(selectedStudent.id)}>delete permenently</button>
   </div>
 )}
